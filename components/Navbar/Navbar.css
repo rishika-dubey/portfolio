@@ -1,0 +1,97 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 10px 60px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.logo{
+    font-size: 25px;
+    background: linear-gradient(270deg, #df8908 10%, #b415ff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: cursive;
+}
+.nav-menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+.nav-menu p{
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    outline: none;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    outline: none;
+}
+.nav-menu p:hover{
+    transform: scale(1.1);
+    /* font-size: 15px; */
+    /* color: #565557; */
+}
+.nav-connect{
+    padding: 8px 20px;
+    border-radius: 40px;
+    background: linear-gradient(267deg, #da7c25 0.36%, #8923e1 102.06%);
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.nav-connect:hover{
+    transform: scale(1.05);
+}
+.closeMenu{
+    display: none;
+}
+.openMenu{
+    display: none;
+}
+@media(max-width: 768px){
+    .navbar{
+        margin: 20px 50px;
+    }
+    .logo{
+        font-size: 36px;
+    }
+    .nav-connect{
+        display: none;
+    }
+    .openMenu{
+        display: block;
+        position: fixed;
+        right: 30px;
+    }
+    .closeMenu{
+        display: block;
+        position: absolute;
+        top:  35px;
+        right: 35px;
+        width: 30px;
+    }
+    .nav-menu{
+        position: fixed;
+        flex-direction: column;
+        align-items: start;
+        top: 0px;
+        gap: 40px;
+        background-color: #1f0016;
+        width: 350px;
+        height: 100%;
+        z-index: 2;
+        transition: right 0.5s;
+        right: -350px;
+    }
+    .nav-menu p{
+        position: relative;
+        top: 90px;
+        font-size: 30px;
+        padding-left: 100px;
+        flex-direction: row;
+    }
+}
